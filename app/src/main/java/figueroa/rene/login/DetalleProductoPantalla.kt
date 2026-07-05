@@ -67,7 +67,7 @@ fun DetalleProductoScreen(
 @Composable
 fun DetalleProductoScreenPreview() {
     MaterialTheme {
-        // Le pasamos el ID 1 para que la vista previa use el primer producto de tu Inventario
+
         DetalleProductoScreen(productoId = 1, onBackClick = {}, onAddToCart = {})
     }
 }

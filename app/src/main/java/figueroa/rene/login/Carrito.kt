@@ -77,7 +77,6 @@ fun CarritoScreen(
 @Composable
 fun CarritoScreenPreview() {
     MaterialTheme {
-        // Simulamos un carrito con un par de productos para la vista previa
         val carritoSimulado = listOf(Inventario.listaProductos[0], Inventario.listaProductos[1])
         CarritoScreen(carrito = carritoSimulado, onBackClick = {})
     }

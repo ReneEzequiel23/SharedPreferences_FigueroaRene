@@ -4,7 +4,7 @@ data class Producto(
     val id: Int,
     val nombre: String,
     val precio: Double,
-    val imagen: Int, // Usamos Int para usar imágenes de los recursos de Android (R.drawable)
+    val imagen: Int,
     val descripcion: String
 )
 
