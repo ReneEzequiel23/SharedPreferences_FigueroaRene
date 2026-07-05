@@ -17,4 +17,17 @@ class PreferenceManager(context: Context) {
     fun logout() {
         sharedPreferences.edit().clear().apply()
     }
+
+    fun saveCart(cartIds: List<Int>) {
+        val cartString = cartIds.joinToString(",")
+        sharedPreferences.edit().putString("cart_items", cartString).apply()
+    }
+
+    // Lee el texto y lo vuelve a convertir en una lista de números
+    fun getCart(): List<Int> {
+        val cartString = sharedPreferences.getString("cart_items", "") ?: ""
+        if (cartString.isEmpty()) return emptyList()
+        // Separa por comas y convierte a Enteros
+        return cartString.split(",").mapNotNull { it.toIntOrNull() }
+    }
 }
